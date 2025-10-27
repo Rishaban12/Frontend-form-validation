@@ -1,0 +1,68 @@
+body{    
+    background-image: url('alien2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}  
+#form{
+    width: 400px;
+    margin: 20vh auto 0 auto;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(240, 241, 243, 0.37);
+    border-radius: 5px;
+    padding: 30px;
+} 
+h1{
+    text-align: center;
+    color: rgb(235, 116, 6); /* main text color */
+  text-shadow:
+    1px 1px 0 black,
+     1px 1px 0 black,
+    1px  1px 0 black,
+     1px  1px 0 black;
+    
+}
+#form button{
+    background-color: #f09c1d;
+    color: white;
+border: 1px solid #231129;
+padding: 10px;
+margin: 20px 0px;
+border-radius: 5px;
+font-size: 20px;
+width: 100%;
+}
+.class-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.class-group input{
+    border-radius: 5px;
+    font-size: 20px;
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #231129;
+
+}
+.class-group label{
+    font-size: 20px;
+    color: #f09c1d;
+}
+.class-group input:focus{
+    outline: 0;
+}
+.class-group .error{
+    color: red;
+    font-size: 16px;
+    margin-top: 5px;
+}
+.class-group.success input{
+    border-color: green;
+}
+.class-group.error input{
+    border-color: red;
+}
